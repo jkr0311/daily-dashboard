@@ -1,0 +1,11 @@
+# 真实数据永不入库
+digest.json
+data/
+*.jsonl
+# 本地素材与密钥
+assets-private/
+*.key
+.env
+# 系统与编辑器
+.DS_Store
+Thumbs.db
